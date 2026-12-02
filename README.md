@@ -57,8 +57,8 @@ Experiencia sólida en diseño de microservicios de alta concurrencia con transa
 - **Entidades de Datos & Depuración:** Extensión de entidades de datos (`WHSShipmentSalesTableEntity` y tablas de staging) vía DMF/OData y depuración técnica de transacciones críticas de inventario (`PurchLine`, `InventTransId`).
 
 ### **Desarrollador Web E-Commerce (Proyecto Productivo SENA)**
-**Algeri Coffee (vía I.E. Juan XXIII / SENA)** | *2023 (6 meses)*
-- Diseño y desarrollo en **PHP** de plataforma E-Commerce de catálogo comercial y gestión de pedidos con entrega de código fuente completo al cliente y aval institucional.
+**Algeri Coffee (vía I.E. Juan XXIII / SENA)** | *2023 (6 meses)* · [Demo en Vivo](https://algeri-coffee.vercel.app) · [Código Fuente](https://github.com/brayancortes22/algeri-coffee)
+- Diseño y desarrollo en **PHP 8** y **MySQL (PDO)** de plataforma E-Commerce con catálogo dinámico filtrable, carrito en sesión con cierre por WhatsApp, roles Admin/Cliente, carga validada de productos y reporte de ventas, con entrega de código fuente completo al cliente y aval institucional.
 
 ---
 
@@ -187,6 +187,22 @@ Herramienta nativa para Android de traducción de videojuegos móviles on-demand
 
 ---
 
+### ☕ [Algeri Coffee — Plataforma E-Commerce de Café Especial](https://algeri-coffee.vercel.app)
+> **Producción en Vivo:** [algeri-coffee.vercel.app](https://algeri-coffee.vercel.app) | **Repositorio:** [github.com/brayancortes22/algeri-coffee](https://github.com/brayancortes22/algeri-coffee) | **Rol:** Desarrollador Web E-Commerce (Proyecto Productivo SENA)
+
+[![PHP 8](https://img.shields.io/badge/PHP%208-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/)
+[![MySQL](https://img.shields.io/badge/MySQL%20%2F%20PDO-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![SQLite](https://img.shields.io/badge/SQLite-Demo%20Serverless-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://sqlite.org/)
+[![Bootstrap 5](https://img.shields.io/badge/Bootstrap%205-7952B3?style=flat-square&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+[![Vercel](https://img.shields.io/badge/Deploy-Vercel%20PHP-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/)
+
+Tienda virtual desarrollada en 2023 durante el Técnico en Programación de Software (SENA / I.E. Juan XXIII) para marca huilense de café artesanal, recuperada, auditada y adaptada para despliegue demo serverless en 2026.
+- **Catálogo Dinámico & Carrito por WhatsApp:** Exploración de productos por categorías, búsqueda/filtrado dinámico, carrito de compras persistente en sesión y cierre de pedido directo a WhatsApp.
+- **Autenticación por Roles & Panel de Gestión:** Control de acceso diferenciado (`Admin` / `Cliente`), registro de usuarios, subida validada de imágenes de productos y reporte operativo de ventas.
+- **Persistencia Dual (MySQL + SQLite Serverless):** Capa de acceso a datos PDO compatible con MySQL productivo y almacenamiento SQLite/sesiones cifradas AES-256-GCM para demo efímera en Vercel.
+
+---
+
 ### ⚡ [TecniApp — Plataforma de Servicios Técnicos](https://tecniapp.netlify.app/)
 > **Producción en Vivo:** [tecniapp.netlify.app](https://tecniapp.netlify.app/)
 
@@ -203,8 +219,8 @@ Aplicación web moderna orientada a la gestión y solicitud de servicios técnic
 
 | Área | Tecnologías, Lenguajes y Herramientas |
 | :--- | :--- |
-| **Backend & Microservicios** | C# (.NET 10 / ASP.NET Core Web API), Java 21 LTS (Spring Boot 3.4.2), X++ (Dynamics 365 F&O), Python (Django 5 DRF, FastAPI), Node.js (Express), LINQ, Entity Framework Core, Spring Data JPA, Celery, Redis, Django Channels (WebSockets / Daphne), Polly (HTTP Resilience), PHP |
-| **Bases de Datos & Motores OLAP** | DuckDB (Motor OLAP columnar embebido), Apache Parquet, PostgreSQL, MySQL 8.4 (Aiven Cloud), SQL Server, Redis, Modelado Relacional 3FN y Esquema Estrella |
+| **Backend & Microservicios** | C# (.NET 10 / ASP.NET Core Web API), Java 21 LTS (Spring Boot 3.4.2), X++ (Dynamics 365 F&O), Python (Django 5 DRF, FastAPI), Node.js (Express), PHP 8 (PDO), LINQ, Entity Framework Core, Spring Data JPA, Celery, Redis, Django Channels (WebSockets / Daphne), Polly (HTTP Resilience) |
+| **Bases de Datos & Motores OLAP** | DuckDB (Motor OLAP columnar embebido), Apache Parquet, PostgreSQL, MySQL 8.4 (Aiven Cloud), SQL Server, SQLite, Redis, Modelado Relacional 3FN y Esquema Estrella |
 | **Frontend & Gráficos 3D** | React 19, TypeScript, Three.js / Globe.gl (WebGL 3D 60 FPS), Canvas 2D nativo, Custom Hooks, JavaScript (ES6+), Vite, Tailwind CSS, Glassmorphism UI |
 | **Móvil & Machine Learning** | Android Nativo (Kotlin), Google ML Kit (OCR & Traducción Neuronal On-Device 100% Offline), MediaProjection, Android MediaSession, .NET MAUI (C#) |
 | **Arquitectura & Metodologías** | Clean Architecture en 4 capas (Entity-Repo-Service-ViewSet), Principios SOLID, Clean Code, Domain-Driven Design (DDD Simplificado), APIs RESTful, Action Classes, DTOs inmutables, Endpoint Facade |
