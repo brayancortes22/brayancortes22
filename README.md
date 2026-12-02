@@ -4,6 +4,9 @@
 *Ecosistema Microsoft (.NET 10, C#, Dynamics 365 F&O X++) | Java Empresarial (Java 21 LTS, Spring Boot 3.4) | DuckDB OLAP Columnar | Frontend React 19, TypeScript & Three.js 3D WebGL*
 
 <p align="left">
+  <a href="https://brayancortes22.github.io/">
+    <img src="https://img.shields.io/badge/🌐_PORTAFOLIO_3D_INTERACTIVO-brayancortes22.github.io-0071E3?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio Oficial 3D" />
+  </a>
   <a href="https://www.linkedin.com/in/brayan-stid-cortes-lombana">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -25,10 +28,10 @@
   <a href="https://accesorios-lilis-2026.vercel.app">
     <img src="https://img.shields.io/badge/Deploy-Accesorios%20Lil%C3%ADs-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Accesorios Lilis Live" />
   </a>
-  <a href="https://tecniapp.netlify.app/">
-    <img src="https://img.shields.io/badge/Deploy-TecniApp-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="TecniApp Live" />
-  </a>
 </p>
+
+> 🚀 **Explora mi Portafolio Espacial Interactivo & Hojas de Vida en Vivo:** **[https://brayancortes22.github.io/](https://brayancortes22.github.io/)**  
+> 🏆 **Reconocimiento Internacional:** *Galactic Problem Solver — NASA Space Apps Challenge 2026* | 🎓 **Tecnólogo ADSO & Técnico en Programación de Software (SENA)**
 
 ---
 
@@ -39,18 +42,23 @@ Desarrollador Full-Stack, Arquitecto de Software & Sistemas de IA especializado 
 Experiencia sólida en diseño de microservicios de alta concurrencia con transaccionalidad ACID y bloqueo pesimista `@Lock(PESSIMISTIC_WRITE)` anti-deadlock, Clean Architecture en 4 capas, desarrollo móvil nativo (**Android Kotlin con ML Kit On-Device y .NET MAUI**), orquestación de agentes de IA y blindaje **DevSecOps** (trampas invisibles Honeypot, Rate Limiting estricto anti-bots, criptografía PBKDF2/JWT y cumplimiento normativo de Habeas Data - Ley 1581 de 2012).
 
 📍 **Ubicación:** Neiva, Huila, Colombia  
+🌐 **Portafolio Web 3D & Descarga de CVs:** [brayancortes22.github.io](https://brayancortes22.github.io/)  
 📞 **Teléfono / WhatsApp:** [+57 310 2944 906](https://wa.me/573102944906)  
 ✉️ **Correo:** [brayanstidcorteslombana@gmail.com](mailto:brayanstidcorteslombana@gmail.com)  
 
 ---
 
-## 💼 Experiencia Profesional
+## 💼 Experiencia Profesional (1 Año Comprobable)
 
-### **Desarrollador Dynamics 365**
-**Software Resources Factory S.A.S** | *2026 (6 meses)*
-- **Personalizaciones & Extensiones:** Desarrollo de personalizaciones y extensiones para **Microsoft Dynamics 365 Finance & Operations** utilizando **X++**.
-- **Lógica de Negocio & Formularios:** Modificación e implementación de clases de delegación, formularios de cotizaciones de ventas y reportes de órdenes de compra (SSRS) directamente en Visual Studio.
-- **Entidades de Datos & Depuración:** Extensión de entidades de datos (`WHSShipmentSalesTableEntity` y tablas de staging) y depuración técnica de transacciones críticas de inventario (`PurchLine`, `InventTransId`).
+### **Desarrollador Microsoft Dynamics 365 F&O**
+**Software Resources Factory S.A.S** | *Dic 2025 – Jun 2026 (6 meses)*
+- **Personalizaciones & Extensiones:** Desarrollo de personalizaciones y extensiones modulares para **Microsoft Dynamics 365 Finance & Operations** utilizando **X++** y **Chain of Command (CoC)**.
+- **Lógica de Negocio & Formularios:** Implementación de clases de delegación, formularios de cotizaciones de ventas y reportes de órdenes de compra (SSRS) en Visual Studio.
+- **Entidades de Datos & Depuración:** Extensión de entidades de datos (`WHSShipmentSalesTableEntity` y tablas de staging) vía DMF/OData y depuración técnica de transacciones críticas de inventario (`PurchLine`, `InventTransId`).
+
+### **Desarrollador Web E-Commerce (Proyecto Productivo SENA)**
+**Algeri Coffee (vía I.E. Juan XXIII / SENA)** | *2023 (6 meses)*
+- Diseño y desarrollo en **PHP** de plataforma E-Commerce de catálogo comercial y gestión de pedidos con entrega de código fuente completo al cliente y aval institucional.
 
 ---
 
