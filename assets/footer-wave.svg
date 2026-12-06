@@ -1,0 +1,22 @@
+<svg width="860" height="90" viewBox="0 0 860 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#waveGrad)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,45 C180,85 320,5 520,45 C690,80 780,20 860,40 L860,90 L0,90 Z;
+              M0,35 C190,5 340,85 530,38 C700,5 780,75 860,45 L860,90 L0,90 Z;
+              M0,45 C180,85 320,5 520,45 C690,80 780,20 860,40 L860,90 L0,90 Z"/>
+  </path>
+  <path fill="#0D1117" fill-opacity="0.72">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0,62 C210,30 390,85 600,52 C740,30 810,70 860,56 L860,90 L0,90 Z;
+              M0,54 C200,85 400,32 610,60 C745,78 815,38 860,58 L860,90 L0,90 Z;
+              M0,62 C210,30 390,85 600,52 C740,30 810,70 860,56 L860,90 L0,90 Z"/>
+  </path>
+  <text x="430" y="76" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">Construido con pasión, Clean Architecture e IA · brayancortes22.github.io</text>
+</svg>
