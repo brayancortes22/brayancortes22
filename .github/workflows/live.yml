@@ -1,0 +1,49 @@
+name: 📡 Live Telemetry Panel
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/update-live.mjs"
+      - ".github/workflows/live.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-section
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Draw the live telemetry panel
+        run: node .github/scripts/update-live.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- assets/live.svg; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/live.svg
+          git commit -m "chore: update live telemetry panel"
+          git pull --rebase origin main
+          git push
