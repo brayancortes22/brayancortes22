@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 214" width="588" height="214" role="img" aria-label="Banking Core API &amp; E-Commerce">
+  <defs>
+    
+  <linearGradient id="scanCyan" x1="0" x2="1">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#38BDF8"/>
+    <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="cardDark" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#090D16"/>
+    <stop offset="100%" stop-color="#0F172A"/>
+  </linearGradient>
+
+    <radialGradient id="cg_en_card-fintech.svg" cx="0.88" cy="0.18" r="0.65">
+      <stop offset="0%" stop-color="#FB923C" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+  .cond { font-family: 'Bahnschrift','Barlow Condensed','Segoe UI',Arial,sans-serif; }
+  .mono { font-family: 'Cascadia Code','SF Mono','JetBrains Mono',Consolas,monospace; }
+  .sans { font-family: 'Segoe UI','Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif; }
+  .scan { animation: scan 7s ease-in-out infinite; }
+  @keyframes scan { 0% { transform: translateX(-340px); } 100% { transform: translateX(1260px); } }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: 0.35; } }
+  @media (prefers-reduced-motion: reduce) { .scan, .pulse, .float-y, .spin-slow { animation: none; } }
+</style>
+  <rect width="588" height="214" rx="16" fill="url(#cardDark)"/>
+  <rect width="588" height="214" rx="16" fill="url(#cg_en_card-fintech.svg)"/>
+  <rect x="0.75" y="0.75" width="586.5" height="212.5" rx="15.25" fill="none" stroke="#FB923C" stroke-opacity="0.34" stroke-width="1.5"/>
+  <rect x="0" y="24" width="4" height="44" rx="2" fill="#FB923C"/>
+
+  <text x="26" y="34" class="mono" font-size="11" font-weight="700" fill="#FB923C" letter-spacing="1.8">FINTECH &amp; COMMERCE · JAVA 21</text>
+  <text x="562" y="34" class="mono" font-size="11" fill="#94A3B8" text-anchor="end">ACID + PROD ↗</text>
+
+  <text x="26" y="72" class="sans" font-size="22" font-weight="800" fill="#F8FAFC">Banking Core API &amp; E-Commerce</text>
+  <text x="26" y="96" class="sans" font-size="13.5" font-weight="600" fill="#BAE6FD">ACID Ledger + Lilís + EcoCaff 3D + Algeri</text>
+
+  <text x="26" y="132" class="sans" font-size="12.5" fill="#CBD5E1">Spring Boot 3.4 with @Lock(PESSIMISTIC_WRITE) anti-deadlock.</text>
+  <text x="26" y="152" class="sans" font-size="12.5" fill="#CBD5E1">Live storefronts with Google SSO, PBKDF2 100k &amp; 3D QR.</text>
+
+  <line x1="26" y1="176" x2="562" y2="176" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <circle cx="32" cy="194" r="3.5" fill="#10B981" class="pulse"/>
+  <text x="44" y="198" class="mono" font-size="11" fill="#94A3B8">Click to inspect architecture &amp; live deploy</text>
+  <rect class="scan" x="0" y="212" width="180" height="2" fill="url(#scanCyan)"/>
+</svg>
