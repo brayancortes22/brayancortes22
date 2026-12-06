@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-bscl.svg",
+  "backgroundColor": "#05070C",
+  "foregroundColor": "#F8FAFC",
+  "strongColor": "#38BDF8",
+  "weakColor": "#94A3B8",
+  "radarColor": "#818CF8",
+  "growingAnimation": true,
+  "contribColors": [
+    "#0F172A",
+    "#0C4A6E",
+    "#0284C7",
+    "#38BDF8",
+    "#818CF8"
+  ]
+}

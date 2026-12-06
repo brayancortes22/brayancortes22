@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="Experiencia y Formación">
+  <defs>
+  <linearGradient id="scanCyan" x1="0" x2="1">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#38BDF8"/>
+    <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="cardDark" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#090D16"/>
+    <stop offset="100%" stop-color="#0F172A"/>
+  </linearGradient>
+</defs>
+  <style>
+  .cond { font-family: 'Bahnschrift','Barlow Condensed','Segoe UI',Arial,sans-serif; }
+  .mono { font-family: 'Cascadia Code','SF Mono','JetBrains Mono',Consolas,monospace; }
+  .sans { font-family: 'Segoe UI','Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif; }
+  .scan { animation: scan 7s ease-in-out infinite; }
+  @keyframes scan { 0% { transform: translateX(-340px); } 100% { transform: translateX(1260px); } }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: 0.35; } }
+  @media (prefers-reduced-motion: reduce) { .scan, .pulse, .float-y, .spin-slow { animation: none; } }
+</style>
+  <rect width="1200" height="248" rx="18" fill="url(#cardDark)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="246.5" rx="17.25" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Left Col: SRF D365 -->
+  <rect x="28" y="26" width="560" height="196" rx="14" fill="#05070C" stroke="#38BDF8" stroke-opacity="0.35"/>
+  <text x="48" y="54" class="mono" font-size="11.5" font-weight="700" fill="#38BDF8">DIC 2025 – JUN 2026 (6 MESES) · SOFTWARE RESOURCES FACTORY</text>
+  <text x="48" y="84" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">Desarrollador Microsoft Dynamics 365 F&amp;O</text>
+  <text x="48" y="114" class="sans" font-size="12.5" fill="#CBD5E1">• Extensiones X++ con Chain of Command (CoC) sin overlayering.</text>
+  <text x="48" y="138" class="sans" font-size="12.5" fill="#CBD5E1">• Entidades DMF/OData (WHSShipmentSalesTableEntity y staging).</text>
+  <text x="48" y="162" class="sans" font-size="12.5" fill="#CBD5E1">• Reportes SSRS en Visual Studio (Data Provider, Contract, Controller).</text>
+  <text x="48" y="186" class="sans" font-size="12.5" fill="#CBD5E1">• Depuración crítica de InventTrans, PurchLine y SalesQuotation.</text>
+
+  <!-- Right Col: Algeri Coffee + SENA -->
+  <rect x="612" y="26" width="560" height="196" rx="14" fill="#05070C" stroke="#FB923C" stroke-opacity="0.35"/>
+  <text x="632" y="54" class="mono" font-size="11.5" font-weight="700" fill="#FB923C">2023 (6 MESES) · ALGERI COFFEE + SENA / I.E. JUAN XXIII</text>
+  <text x="632" y="84" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">Desarrollador Web E-Commerce &amp; Formación SENA</text>
+  <text x="632" y="114" class="sans" font-size="12.5" fill="#CBD5E1">• Tienda E-Commerce PHP + MySQL con entrega completa de código fuente.</text>
+  <text x="632" y="142" class="sans" font-size="12.5" fill="#38BDF8">• Tecnólogo en Análisis y Desarrollo de Software — SENA (Oct 2026).</text>
+  <text x="632" y="166" class="sans" font-size="12.5" fill="#38BDF8">• Técnico en Programación de Software — SENA (Nov 2023).</text>
+  <text x="632" y="190" class="sans" font-size="12.5" fill="#94A3B8">• Español (Nativo) · Inglés (A2 / B1 Técnico — Docs Oficiales).</text>
+</svg>

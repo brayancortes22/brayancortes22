@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="GLAC Tinto Games y Aurora">
+  <defs>
+    
+  <linearGradient id="scanCyan" x1="0" x2="1">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#38BDF8"/>
+    <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="cardDark" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#090D16"/>
+    <stop offset="100%" stop-color="#0F172A"/>
+  </linearGradient>
+
+    <radialGradient id="aurGlow" cx="0.85" cy="0.25" r="0.65">
+      <stop offset="0%" stop-color="#F5C44B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F5C44B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+  .cond { font-family: 'Bahnschrift','Barlow Condensed','Segoe UI',Arial,sans-serif; }
+  .mono { font-family: 'Cascadia Code','SF Mono','JetBrains Mono',Consolas,monospace; }
+  .sans { font-family: 'Segoe UI','Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif; }
+  .scan { animation: scan 7s ease-in-out infinite; }
+  @keyframes scan { 0% { transform: translateX(-340px); } 100% { transform: translateX(1260px); } }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: 0.35; } }
+  @media (prefers-reduced-motion: reduce) { .scan, .pulse, .float-y, .spin-slow { animation: none; } }
+</style>
+  <rect width="1200" height="250" rx="18" fill="#080B12"/>
+  <rect width="1200" height="250" rx="18" fill="url(#aurGlow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="248.5" rx="17.25" fill="none" stroke="#F5C44B" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <text x="36" y="42" class="mono" font-size="12" font-weight="700" fill="#F5C44B" letter-spacing="2">GLAC TINTO GAMES · HUILA, COLOMBIA · CO-FUNDADO POR BRAYAN CORTÉS &amp; DIEGO ARIAS (@DiegoArias32)</text>
+  <text x="36" y="88" class="cond" font-size="40" font-weight="800" fill="#F8FAFC">AURORA CERO · AURORA ENGINE · NEURAL RENDERING</text>
+  <text x="36" y="118" class="sans" font-size="14" fill="#CBD5E1">Alianza entre GLAC (cumbre andina &amp; pipeline 3D con Diego) y TINTO (café huilense, arquitectura backend, IA agéntica y DevSecOps).</text>
+
+  <!-- 4 studio pillars -->
+  <rect x="36" y="142" width="270" height="78" rx="12" fill="#0E1424" stroke="#F5C44B" stroke-opacity="0.3"/>
+  <text x="52" y="166" class="mono" font-size="11.5" font-weight="700" fill="#F5C44B">AURORA CERO (UE 5.8)</text>
+  <text x="52" y="186" class="sans" font-size="12" fill="#E2E8F0">Co-op FPS 4 jugadores en C++</text>
+  <text x="52" y="204" class="sans" font-size="11.5" fill="#94A3B8">DLSS + FSR + XeSS · 67.9 FPS</text>
+
+  <rect x="322" y="142" width="270" height="78" rx="12" fill="#0E1424" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <text x="338" y="166" class="mono" font-size="11.5" font-weight="700" fill="#38BDF8">AURORA ENGINE (C++)</text>
+  <text x="338" y="186" class="sans" font-size="12" fill="#E2E8F0">Fork Godot con aurora_core</text>
+  <text x="338" y="204" class="sans" font-size="11.5" fill="#94A3B8">aurora_intelligence &amp; aurora_mcp</text>
+
+  <rect x="608" y="142" width="270" height="78" rx="12" fill="#0E1424" stroke="#818CF8" stroke-opacity="0.3"/>
+  <text x="624" y="166" class="mono" font-size="11.5" font-weight="700" fill="#818CF8">AURORA NEURAL RENDER</text>
+  <text x="624" y="186" class="sans" font-size="12" fill="#E2E8F0">Frame Gen Direct3D 11 · 119.8 FPS</text>
+  <text x="624" y="204" class="sans" font-size="11.5" fill="#94A3B8">Manifiestos firmados ECDSA P-256</text>
+
+  <rect x="894" y="142" width="270" height="78" rx="12" fill="#0E1424" stroke="#10B981" stroke-opacity="0.3"/>
+  <text x="910" y="166" class="mono" font-size="11.5" font-weight="700" fill="#10B981">VIRTUAL &amp; INTRO STUDIO</text>
+  <text x="910" y="186" class="sans" font-size="12" fill="#E2E8F0">Oficina 32×32 + Enjambres IA</text>
+  <text x="910" y="204" class="sans" font-size="11.5" fill="#94A3B8">Blender 5.2 + 319 Tools MCP</text>
+
+  <rect class="scan" x="0" y="248" width="320" height="2" fill="url(#scanCyan)"/>
+</svg>
