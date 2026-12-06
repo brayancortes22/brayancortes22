@@ -6,11 +6,11 @@
 
 <br/>
 
-<a href="https://brayancortes22.github.io/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portafolio 3D en Vivo"/></a>
-<a href="https://glactintogames.com"><img src="./assets/btn-studio.svg" height="44" alt="glactintogames.com"/></a>
-<a href="https://www.linkedin.com/in/brayan-stid-cortes-lombana"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>
-<a href="https://wa.me/573102944906?text=Hola%20Brayan%2C%20te%20contacto%20desde%20tu%20perfil%20de%20GitHub"><img src="./assets/btn-whatsapp.svg" height="44" alt="WhatsApp"/></a>
-<a href="mailto:brayanstidcorteslombana@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email Directo"/></a>
+<a href="https://brayancortes22.github.io/"><img src="./assets/btn-portfolio.svg" height="38" alt="Portafolio 3D en Vivo"/></a>
+<a href="https://glactintogames.com"><img src="./assets/btn-studio.svg" height="38" alt="glactintogames.com"/></a>
+<a href="https://www.linkedin.com/in/brayan-stid-cortes-lombana"><img src="./assets/btn-linkedin.svg" height="38" alt="LinkedIn"/></a>
+<a href="https://wa.me/573102944906?text=Hola%20Brayan%2C%20te%20contacto%20desde%20tu%20perfil%20de%20GitHub"><img src="./assets/btn-whatsapp.svg" height="38" alt="WhatsApp"/></a>
+<a href="mailto:brayanstidcorteslombana@gmail.com"><img src="./assets/btn-email.svg" height="38" alt="Email Directo"/></a>
 
 </div>
 
@@ -31,10 +31,9 @@
 </a>
 
 <p align="center">
-  <a href="https://glactintogames.com"><img src="./assets/img/glactinto.png" width="24.2%" alt="glactintogames.com en vivo"/></a>
-  <img src="./assets/img/aurora-refugio-rayos-de-sol.jpg" width="24.2%" alt="Aurora Cero — Refugio con rayos volumétricos en Unreal Engine 5.8"/>
-  <img src="./assets/img/aurora-farol-y-muro-de-hielo.jpg" width="24.2%" alt="Aurora Cero — Farol y muro de hielo en Unreal Engine 5.8"/>
-  <img src="./assets/img/aurora-contraluz-entre-troncos.jpg" width="24.2%" alt="Aurora Cero — Bosque andino a contraluz en Unreal Engine 5.8"/>
+  <img src="./assets/img/aurora-refugio-rayos-de-sol.jpg" width="32.6%" alt="Aurora Cero — Refugio con rayos volumétricos en Unreal Engine 5.8"/>
+  <img src="./assets/img/aurora-farol-y-muro-de-hielo.jpg" width="32.6%" alt="Aurora Cero — Farol y muro de hielo en Unreal Engine 5.8"/>
+  <img src="./assets/img/aurora-contraluz-entre-troncos.jpg" width="32.6%" alt="Aurora Cero — Bosque andino a contraluz en Unreal Engine 5.8"/>
 </p>
 
 **[GLAC Tinto Games](https://glactintogames.com)** es el estudio independiente de videojuegos, motores y tecnología gráfica que co-fundé junto a mi socio y compañero **[Diego Arias (`@DiegoArias32`)](https://github.com/DiegoArias32)** en el Huila, Colombia. En **Aurora Cero** (FPS cooperativo para 4 jugadores en **Unreal Engine 5.8 + C++** con DLSS, FSR y XeSS) integramos pipeline 3D en Blender, arquitectura cliente/servidor y herramientas propias: **AURORA Engine** (fork nativo de Godot en C++ con `aurora_core`, `aurora_intelligence`, `aurora_mcp`), **AURORA Neural Rendering** (flujo óptico en Direct3D 11 a 119.8 FPS con manifiestos firmados ECDSA P-256), **GLAC Tinto Virtual Studio** (oficina 32×32 multi-agente) y **GLAC Tinto Cinematic Intro Studio** (animación PBR en Blender 5.2 a 60 FPS).
@@ -67,9 +66,10 @@
 </p>
 
 <p align="center">
-  <a href="https://nasa-earth-trend-detective.vercel.app/"><img src="./assets/img/nasa.png" width="32.6%" alt="NASA Earth System Trend Detective en vivo"/></a>
-  <a href="https://yanbal-prestige-9g5o.vercel.app"><img src="./assets/img/yanbal.png" width="32.6%" alt="ZORVELA Yanbal Prestige en vivo"/></a>
-  <a href="https://autogestion-sena.vercel.app"><img src="./assets/img/sena.png" width="32.6%" alt="Portal Autogestión SENA en vivo"/></a>
+  <a href="https://glactintogames.com"><img src="./assets/img/glactinto.png" width="24.2%" alt="glactintogames.com en vivo"/></a>
+  <a href="https://nasa-earth-trend-detective.vercel.app/"><img src="./assets/img/nasa.png" width="24.2%" alt="NASA Earth System Trend Detective en vivo"/></a>
+  <a href="https://yanbal-prestige-9g5o.vercel.app"><img src="./assets/img/yanbal.png" width="24.2%" alt="ZORVELA Yanbal Prestige en vivo"/></a>
+  <a href="https://autogestion-sena.vercel.app"><img src="./assets/img/sena.png" width="24.2%" alt="Portal Autogestión SENA en vivo"/></a>
 </p>
 <p align="center">
   <a href="https://bscl-music.vercel.app"><img src="./assets/img/bsclmusic.png" width="24.2%" alt="BSCL Music en vivo"/></a>
