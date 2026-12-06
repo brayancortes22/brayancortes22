@@ -1,5 +1,10 @@
 <div align="center">
 
+<p align="right">
+  <img src="./assets/btn-lang-es-active.svg" height="34" alt="Español Activo"/>
+  <a href="https://github.com/brayancortes22/brayancortes22/blob/main/README.en.md"><img src="./assets/btn-lang-en.svg" height="34" alt="Switch to English"/></a>
+</p>
+
 <a href="https://brayancortes22.github.io/">
   <img src="./assets/hero-banner.svg" width="100%" alt="Brayan Stid Cortés Lombana (bscl) — Co-Founder GLAC Tinto Games · Full-Stack Architect" />
 </a>
