@@ -1,0 +1,81 @@
+<svg width="860" height="220" viewBox="0 0 860 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="860" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070C"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.2" cy="0.3" r="0.6">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="0.82" cy="0.7" r="0.6">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="860" height="220" rx="18" fill="url(#bgGrad)"/>
+  <rect width="860" height="220" rx="18" fill="url(#grid)"/>
+  <rect width="860" height="220" rx="18" fill="url(#glowCyan)"/>
+  <rect width="860" height="220" rx="18" fill="url(#glowIndigo)"/>
+  <rect x="1" y="1" width="858" height="218" rx="17" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <!-- Animated Orbital Vortex Decoration (Right) -->
+  <g transform="translate(745, 110)">
+    <circle r="68" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1.2" stroke-dasharray="6 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="48" stroke="#818CF8" stroke-opacity="0.30" stroke-width="1.5" stroke-dasharray="14 8">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="28" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5">
+      <animate attributeName="r" values="26;31;26" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="68" cy="0" r="4" fill="#38BDF8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-48" cy="0" r="3.5" fill="#818CF8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="5" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.5">BSCL</text>
+  </g>
+
+  <!-- Floating Particles -->
+  <circle cx="520" cy="48" r="2" fill="#38BDF8" opacity="0.7">
+    <animate attributeName="cy" values="48;38;48" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="615" cy="170" r="2.5" fill="#818CF8" opacity="0.6">
+    <animate attributeName="cy" values="170;158;170" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="430" cy="182" r="1.8" fill="#10B981" opacity="0.7">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Status Pill -->
+  <g transform="translate(38, 36)">
+    <rect width="290" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <circle cx="16" cy="13" r="4" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="28" y="17" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.8">NASA GALACTIC PROBLEM SOLVER 2026</text>
+  </g>
+
+  <!-- Name & Role -->
+  <text x="38" y="106" fill="url(#titleGrad)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8">Brayan Stid Cortés Lombana</text>
+  <text x="38" y="138" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="500">Full-Stack Architect · Microsoft Dynamics 365 F&amp;O · AI &amp; 3D WebGL</text>
+
+  <!-- Portfolio URL Pill -->
+  <g transform="translate(38, 162)">
+    <rect width="335" height="28" rx="14" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="16" y="18.5" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">🌐 brayancortes22.github.io  |  📍 Neiva, CO</text>
+  </g>
+</svg>
